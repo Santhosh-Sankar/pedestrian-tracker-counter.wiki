@@ -27,3 +27,10 @@ The following table provides the detailed tracking performance results of DeepSO
 | **ID Sw.**     | 637               | 589                    |
 | **Frag**       | 1506              | 1431                   | 
 
+### Plots
+
+1. Yolov3 and DeepSORT
+![](https://github.com/Santhosh-Sankar/pedestrian-detection-tracking-counting/blob/main/results/yolov3.png)
+
+2. Faster RCNN and DeepSORT
+![](https://github.com/Santhosh-Sankar/pedestrian-detection-tracking-counting/blob/main/results/frcnn.png)
