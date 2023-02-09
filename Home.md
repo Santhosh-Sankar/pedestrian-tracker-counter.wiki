@@ -29,8 +29,12 @@ The following table provides the detailed tracking performance results of DeepSO
 
 ### Plots
 
-1. Yolov3 and DeepSORT
-![](https://github.com/Santhosh-Sankar/pedestrian-detection-tracking-counting/blob/main/results/yolov3.png)
+#### 1. Yolov3 and DeepSORT
+<p align='center'>
+    <img src="https://github.com/Santhosh-Sankar/pedestrian-detection-tracking-counting/blob/main/results/yolov3.png" alt="animation" width="600"/>
+</p>
 
-2. Faster RCNN and DeepSORT
-![](https://github.com/Santhosh-Sankar/pedestrian-detection-tracking-counting/blob/main/results/frcnn.png)
+#### 2. Faster RCNN (Inceptionv2) and DeepSORT
+<p align='center'>
+    <img src="https://github.com/Santhosh-Sankar/pedestrian-detection-tracking-counting/blob/main/results/frcnn.png" alt="animation" width="600"/>
+</p>
