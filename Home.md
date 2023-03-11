@@ -11,6 +11,7 @@ The following table provides the detailed tracking performance results of DeepSO
 | :-----------:  | :---------------: | :--------------------: |
 | **HOTA**       | 33.226            | 31.911                 |
 | **MOTA**       | 33.476            | 27.716                 |
+| **MOTP**       | 75.065            | 72.055                 |
 | **MT**         | 75                | 76                     |
 | **ML**         | 210               | 236                    |
 | **FP**         | 7225              | 9560                   |
