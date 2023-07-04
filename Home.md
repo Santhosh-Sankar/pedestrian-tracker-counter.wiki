@@ -7,7 +7,7 @@ The primary purpose of this project is to track and count pedestrians using Yolo
 The following table provides the detailed tracking performance results of DeepSORT tracker with Yolov3 and Inceptionv2 (FrCNN) as object detectors against CLEAR-MOT and HOTA metrics.
 
 
-| Metric/Tracker | Yolov3 & DeepSORT | Inceptionv2 & DeepSORT |
+| Metric         | Yolov3 & DeepSORT | Inceptionv2 & DeepSORT |
 | :-----------:  | :---------------: | :--------------------: |
 | **HOTA**       | 33.226            | 31.911                 |
 | **MOTA**       | 33.476            | 27.716                 |
